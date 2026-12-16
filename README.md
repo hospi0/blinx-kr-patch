@@ -1,4 +1,4 @@
-# 블링크스: 더 타임 스위퍼 (Xbox 북미판 Rev 1) 한글 패치
+# 블링스: 더 타임 스위퍼 (Xbox 북미판 Rev 1) 한글 패치
 
 BLiNX: the time sweeper 의 시험 단계 한글 패치입니다. 배포 묶음(xdelta)은 릴리즈에 있습니다.
 
